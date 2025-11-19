@@ -1,0 +1,26 @@
+{
+    "melhor_modelo": "Random Forest",
+    "acuracia_validacao": 77.61194029850746,
+    "precisao": 0.8125,
+    "recall": 0.8125,
+    "todos_modelos": {
+        "Random Forest": {
+            "train_acc": 100.0,
+            "val_acc": 77.61194029850746,
+            "precision": 0.8125,
+            "recall": 0.8125
+        },
+        "SVM": {
+            "train_acc": 98.69451697127938,
+            "val_acc": 68.65671641791045,
+            "precision": 0.7714285714285715,
+            "recall": 0.675
+        },
+        "Neural Network": {
+            "train_acc": 90.07832898172323,
+            "val_acc": 69.40298507462687,
+            "precision": 0.7532467532467533,
+            "recall": 0.725
+        }
+    }
+}
